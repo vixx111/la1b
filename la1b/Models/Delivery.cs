@@ -11,7 +11,7 @@ public partial class Delivery
 
     public string? NameCompany { get; set; }
 
-    public long? Phone { get; set; }
+    public string? Phone { get; set; }
 
     public string? Inn { get; set; }
 
